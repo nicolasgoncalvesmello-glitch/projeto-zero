@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projeto Zero · Tire sua ideia do papel com IA</title>
+<meta name="description" content="Curso para tirar uma ideia do papel usando IA, mesmo sem saber programar: do zero ao projeto publicado em 30 dias, gastando quase nada.">
+<style>
+:root{--ink:#1d1b2a;--c:#e8613c;--cd:#c2461f;--cl:#fff1ea;--g:#6d6a79;--bg:#fbf8f5;--line:#eee4dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:18px}
+a{color:var(--cd)}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+.btn{display:inline-block;background:var(--c);color:#fff;text-decoration:none;font-weight:700;padding:16px 30px;border-radius:99px;font-size:18px;box-shadow:0 8px 24px rgba(232,97,60,.35)}
+.btn:hover{background:var(--cd)}
+header{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:26px 0 90px}
+header:after{content:"";position:absolute;right:-140px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#f4875f,var(--c) 50%,#b8401c)}
+header .w{position:relative;z-index:1}
+.logo{font-weight:800;font-size:20px;display:flex;align-items:center;gap:8px}.logo:before{content:"";width:13px;height:13px;border-radius:50%;background:var(--c)}
+.hero{max-width:660px;margin-top:70px}
+.k{letter-spacing:2px;text-transform:uppercase;color:#ffb79c;font-weight:700;font-size:13px}
+h1{font-size:52px;line-height:1.05;margin:12px 0 18px;letter-spacing:-1px}
+.hero p{color:#d9d5e2;font-size:20px;margin:0 0 28px}
+.chips span{display:inline-block;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 14px;margin:18px 8px 0 0;font-size:14px;font-weight:600}
+section{padding:70px 0}
+h2{font-size:36px;line-height:1.15;margin:0 0 14px;letter-spacing:-.5px}
+.sub{color:var(--g);max-width:680px;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.card b{display:block;font-size:19px;margin-bottom:6px}.card p{margin:0;color:var(--g);font-size:16px}
+.num{font-size:40px;font-weight:800;color:var(--c);line-height:1}
+.dark{background:var(--ink);color:#fff}.dark .sub{color:#bdb8c9}.dark .card{background:#26243a;border-color:#3a3750}.dark .card p{color:#cfcadb}
+.ideia{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.ideia div{background:#26243a;border-radius:18px;padding:20px 16px;text-align:center}
+.ideia strong{display:block;font-size:44px;color:var(--c);line-height:1.1}.ideia span{font-size:15px;color:#cfcadb}
+.mods{counter-reset:m;display:grid;gap:10px}
+.mod{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;display:flex;gap:16px;align-items:baseline}
+.mod em{font-style:normal;font-weight:800;color:var(--cd);min-width:110px;font-size:15px}
+.mod span{color:var(--g);font-size:16px}
+.check li{list-style:none;padding-left:34px;position:relative;margin:10px 0}
+.check li:before{content:"✓";position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--cl);color:var(--cd);font-weight:800;text-align:center;line-height:24px;font-size:14px}
+.no li:before{content:"✕";background:#f1eef3;color:var(--g)}
+ul{padding:0;margin:0}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.preco{background:#fff;border:2px solid var(--c);border-radius:26px;padding:36px;text-align:center;max-width:520px;margin:0 auto}
+.preco .v{font-size:60px;font-weight:800;line-height:1;margin:12px 0}.preco .v small{font-size:22px}
+.preco p{color:var(--g);font-size:16px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:var(--g);font-size:16px}
+footer{padding:36px 0;color:var(--g);font-size:14px;text-align:center}
+@media(max-width:760px){body{font-size:17px}h1{font-size:36px}h2{font-size:28px}header:after{width:300px;height:300px;right:-160px;top:-120px}.hero{margin-top:40px}.ideia{grid-template-columns:repeat(2,1fr)}.duas{grid-template-columns:1fr}.mod{flex-direction:column;gap:2px}section{padding:50px 0}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="logo">Projeto Zero</div>
+<div class="hero">
+<div class="k">Curso · IA na prática</div>
+<h1>Tire sua ideia do papel com IA, mesmo sem saber programar.</h1>
+<p>Em 30 dias você sai de "tenho uma ideia" para um projeto publicado na internet, com link para mostrar. Gastando de R$ 0 a R$ 40.</p>
+<a class="btn" href="#comprar">Quero começar o meu projeto</a>
+<div class="chips"><span>13 módulos</span><span>68 aulas</span><span>13 vídeos explicativos</span><span>Prompts prontos</span></div>
+</div></div></header>
+
+<section><div class="w">
+<h2>Você já tentou pedir "faz um site para mim" para a IA?</h2>
+<p class="sub">E recebeu algo genérico, que quebrava quando você mexia, sem saber como colocar no ar? O problema quase nunca é a IA. É a falta de um caminho: pedir bem, dividir em pedaços pequenos, testar e publicar.</p>
+<div class="grid">
+<div class="card"><b>Sem programar</b><p>Você não escreve código do zero. Aprende a pedir, entender o que a IA entregou e corrigir quando ela erra.</p></div>
+<div class="card"><b>Gastando quase nada</b><p>Tudo com ferramentas gratuitas. O único gasto opcional é o domínio .com.br, de R$ 40 por ano.</p></div>
+<div class="card"><b>Com algo real no final</b><p>No fim de cada módulo você tem uma entrega concreta, e no fim do curso, um projeto publicado.</p></div>
+</div></div></section>
+
+<section class="dark"><div class="w">
+<h2>O método I.D.E.I.A.</h2>
+<p class="sub">Cinco etapas que servem para qualquer projeto, de uma página simples a um jogo no navegador.</p>
+<div class="ideia">
+<div><strong>I</strong><span>Ideia: o que vale a pena fazer</span></div>
+<div><strong>D</strong><span>Desenho: o que entra na primeira versão</span></div>
+<div><strong>E</strong><span>Execução: construir em pedaços</span></div>
+<div><strong>I</strong><span>Imperfeições: quando a IA erra</span></div>
+<div><strong>A</strong><span>Ao ar: publicar e mostrar</span></div>
+</div></div></section>
+
+<section><div class="w">
+<h2>Escolha o que você vai construir</h2>
+<p class="sub">No Módulo 6 você escolhe uma trilha. Todas usam o mesmo método.</p>
+<div class="grid">
+<div class="card"><div class="num">A</div><b>Site para um negócio</b><p>Uma página profissional para um pequeno negócio, com contato e endereço próprio.</p></div>
+<div class="card"><div class="num">B</div><b>Produto digital</b><p>Um kit ou material para vender, cadastrado numa plataforma de pagamento.</p></div>
+<div class="card"><div class="num">C</div><b>Vídeos com código</b><p>Vídeos curtos animados, feitos com código, sem aparecer e sem gerador de vídeo.</p></div>
+<div class="card"><div class="num">D</div><b>Jogo no navegador</b><p>Um jogo simples que abre em qualquer celular, publicado com link.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="w">
+<h2>O que tem em cada módulo</h2>
+<p class="sub">Aulas curtas, com passo a passo, imagens das telas marcadas e prompts prontos para copiar.</p>
+<div class="mods">
+<div class="mod"><em>Guia</em><span>O mapa do curso e o método I.D.E.I.A.</span></div>
+<div class="mod"><em>Módulo 0</em><span>Comece aqui: o que a IA faz bem e mal, e as contas gratuitas</span></div>
+<div class="mod"><em>Módulo 1</em><span>Projeto Relâmpago: sua primeira página no ar em menos de 1 hora</span></div>
+<div class="mod"><em>Módulo 2</em><span>Da ideia ao plano: um plano mínimo que cabe em três semanas</span></div>
+<div class="mod"><em>Módulo 3</em><span>Construindo com IA: pedir bem, dividir e testar cada parte</span></div>
+<div class="mod"><em>Módulo 4</em><span>Quando a IA erra: corrigir com método e guardar versões</span></div>
+<div class="mod"><em>Módulo 5</em><span>No ar por quase nada: endereço próprio, formulário e site rápido</span></div>
+<div class="mod"><em>Módulo 6</em><span>Sua trilha: site, produto digital, vídeos ou jogo</span></div>
+<div class="mod"><em>Módulo 7</em><span>Mostre e monetize: divulgar com honestidade e o primeiro passo para cobrar</span></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="w duas">
+<div><h2>É para você se...</h2><ul class="check">
+<li>Tem uma ideia parada e não sabe por onde começar.</li>
+<li>Não sabe programar, ou sabe pouco.</li>
+<li>Quer usar IA para construir, não só para conversar.</li>
+<li>Prefere aprender fazendo, com um projeto de verdade.</li></ul></div>
+<div><h2>Não é para você se...</h2><ul class="check no">
+<li>Procura dinheiro rápido ou renda garantida.</li>
+<li>Quer um curso de programação avançada.</li>
+<li>Não pode dedicar algumas horas por semana.</li></ul></div>
+</div></section>
+
+<section id="comprar" class="dark"><div class="w">
+<div class="preco" style="background:#fff;color:var(--ink)">
+<div class="k" style="color:var(--cd)">Acesso completo</div>
+<div class="v"><small>R$</small> 97</div>
+<p>Pagamento único · acesso pela área de membros da Kiwify</p>
+<ul class="check" style="text-align:left;margin:20px 0 26px">
+<li>13 módulos e 68 aulas</li><li>13 vídeos explicativos</li><li>Imagens passo a passo das telas</li>
+<li>Prompts prontos para copiar</li><li>Apostilas e cadernos de exercícios em PDF</li><li>Bônus: o curso inteiro para usar sem internet</li></ul>
+<a class="btn" id="checkout" href="#comprar">Comprar agora</a>
+<p style="margin-top:16px">Garantia de 7 dias: se não for para você, peça o reembolso pela Kiwify.</p>
+</div></div></section>
+
+<section><div class="w" style="max-width:820px">
+<h2>Perguntas frequentes</h2>
+<details><summary>Preciso saber programar?</summary><p>Não. O curso ensina a pedir para a IA, entender o que ela entregou e testar. Você lê e ajusta código aos poucos, sem decorar nada.</p></details>
+<details><summary>Quanto vou gastar além do curso?</summary><p>De R$ 0 a R$ 40. Todas as ferramentas usadas têm versão gratuita. O domínio .com.br é opcional e custa cerca de R$ 40 por ano.</p></details>
+<details><summary>Preciso de um computador potente?</summary><p>Não. Qualquer computador que abra um navegador serve. Dá para assistir às aulas pelo celular.</p></details>
+<details><summary>Quanto tempo leva?</summary><p>A proposta é publicar o projeto em cerca de 30 dias, fazendo uma aula por dia. Você pode ir no seu ritmo.</p></details>
+<details><summary>O curso promete que vou ganhar dinheiro?</summary><p>Não. O curso ensina a construir e publicar um projeto. O Módulo 7 mostra como divulgar e dar o primeiro passo para cobrar, sem promessa de resultado.</p></details>
+<details><summary>Como recebo o acesso?</summary><p>Logo depois da compra, por e-mail, na área de membros da Kiwify.</p></details>
+</div></section>
+
+<footer>Projeto Zero · Pagamento e entrega pela Kiwify</footer>
+</body>
+</html>
