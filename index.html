@@ -8,49 +8,48 @@
 <title>Projeto Zero · Tire sua ideia do papel com IA</title>
 <meta name="description" content="Curso para tirar uma ideia do papel usando IA, mesmo sem saber programar: do zero ao projeto publicado em 30 dias, gastando quase nada.">
 <style>
-:root{--ink:#1d1b2a;--c:#e8613c;--cd:#c2461f;--cl:#fff1ea;--g:#6d6a79;--bg:#fbf8f5;--line:#eee4dc}
+:root{--ink:#1f1c19;--t:#3d3832;--c:#6b4f3a;--cd:#4a3728;--cl:#f3ede4;--g:#7a736a;--bg:#faf7f2;--paper:#fffdf9;--line:#e4dccf}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:18px}
+body{margin:0;font-family:Georgia,"Iowan Old Style","Times New Roman",serif;color:var(--t);background:var(--bg);line-height:1.7;font-size:18px}
+h1,h2,.logo,.btn,.k,.chips,.mod em,.num,.preco .v,summary,.card b{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
 a{color:var(--cd)}
-.w{max-width:1080px;margin:0 auto;padding:0 22px}
-.btn{display:inline-block;background:var(--c);color:#fff;text-decoration:none;font-weight:700;padding:16px 30px;border-radius:99px;font-size:18px;box-shadow:0 8px 24px rgba(232,97,60,.35)}
+.w{max-width:1000px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;padding:15px 28px;border-radius:6px;font-size:16px;letter-spacing:.2px}
 .btn:hover{background:var(--cd)}
-header{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:26px 0 90px}
-header:after{content:"";position:absolute;right:-140px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#f4875f,var(--c) 50%,#b8401c)}
-header .w{position:relative;z-index:1}
-.logo{font-weight:800;font-size:20px;display:flex;align-items:center;gap:8px}.logo:before{content:"";width:13px;height:13px;border-radius:50%;background:var(--c)}
-.hero{max-width:660px;margin-top:70px}
-.k{letter-spacing:2px;text-transform:uppercase;color:#ffb79c;font-weight:700;font-size:13px}
-h1{font-size:52px;line-height:1.05;margin:12px 0 18px;letter-spacing:-1px}
-.hero p{color:#d9d5e2;font-size:20px;margin:0 0 28px}
-.chips span{display:inline-block;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 14px;margin:18px 8px 0 0;font-size:14px;font-weight:600}
-section{padding:70px 0}
-h2{font-size:36px;line-height:1.15;margin:0 0 14px;letter-spacing:-.5px}
-.sub{color:var(--g);max-width:680px;margin:0 0 34px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
-.card b{display:block;font-size:19px;margin-bottom:6px}.card p{margin:0;color:var(--g);font-size:16px}
-.num{font-size:40px;font-weight:800;color:var(--c);line-height:1}
-.dark{background:var(--ink);color:#fff}.dark .sub{color:#bdb8c9}.dark .card{background:#26243a;border-color:#3a3750}.dark .card p{color:#cfcadb}
+header{background:var(--cl);color:var(--ink);padding:28px 0 84px;border-bottom:1px solid var(--line)}
+.logo{font-weight:700;font-size:18px;display:flex;align-items:center;gap:10px;color:var(--ink)}.logo:before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--c)}
+.hero{max-width:680px;margin-top:72px}
+.k{letter-spacing:2px;text-transform:uppercase;color:var(--c);font-weight:600;font-size:12px}
+h1{font-size:48px;line-height:1.1;margin:14px 0 20px;letter-spacing:-1px;color:var(--ink);font-weight:700}
+.hero p{color:var(--t);font-size:20px;margin:0 0 30px}
+.chips span{display:inline-block;border:1px solid var(--line);background:var(--paper);border-radius:4px;padding:5px 12px;margin:20px 8px 0 0;font-size:13px;font-weight:500;color:var(--g)}
+section{padding:76px 0}
+h2{font-size:32px;line-height:1.2;margin:0 0 14px;letter-spacing:-.5px;color:var(--ink);font-weight:700}
+.sub{color:var(--g);max-width:680px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:24px}
+.card b{display:block;font-size:17px;margin-bottom:6px;color:var(--ink)}.card p{margin:0;color:var(--g);font-size:16px}
+.num{font-size:34px;font-weight:700;color:var(--c);line-height:1}
+.dark{background:#2b2420;color:#efe7dc}.dark h2{color:#faf7f2}.dark .sub{color:#b9ad9e}.dark .card{background:#352c27;border-color:#4a3f38}.dark .card b{color:#faf7f2}.dark .card p{color:#cfc4b6}
 .ideia{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.ideia div{background:#26243a;border-radius:18px;padding:20px 16px;text-align:center}
-.ideia strong{display:block;font-size:44px;color:var(--c);line-height:1.1}.ideia span{font-size:15px;color:#cfcadb}
-.mods{counter-reset:m;display:grid;gap:10px}
-.mod{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;display:flex;gap:16px;align-items:baseline}
-.mod em{font-style:normal;font-weight:800;color:var(--cd);min-width:110px;font-size:15px}
-.mod span{color:var(--g);font-size:16px}
-.check li{list-style:none;padding-left:34px;position:relative;margin:10px 0}
-.check li:before{content:"✓";position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--cl);color:var(--cd);font-weight:800;text-align:center;line-height:24px;font-size:14px}
-.no li:before{content:"✕";background:#f1eef3;color:var(--g)}
+.ideia div{border:1px solid #4a3f38;border-radius:8px;padding:20px 16px;text-align:center}
+.ideia strong{display:block;font-size:38px;color:#c9b39a;line-height:1.1;font-family:Georgia,serif;font-weight:400}.ideia span{font-size:15px;color:#cfc4b6}
+.mods{counter-reset:m;display:grid;gap:0;border-top:1px solid var(--line)}
+.mod{border-bottom:1px solid var(--line);padding:16px 4px;display:flex;gap:16px;align-items:baseline}
+.mod em{font-style:normal;font-weight:600;color:var(--c);min-width:110px;font-size:14px;letter-spacing:.3px}
+.mod span{color:var(--t);font-size:16px}
+.check li{list-style:none;padding-left:28px;position:relative;margin:10px 0}
+.check li:before{content:"✓";position:absolute;left:0;top:0;color:var(--c);font-weight:700;font-size:15px}
+.no li:before{content:"–";color:var(--g)}
 ul{padding:0;margin:0}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.preco{background:#fff;border:2px solid var(--c);border-radius:26px;padding:36px;text-align:center;max-width:520px;margin:0 auto}
-.preco .v{font-size:60px;font-weight:800;line-height:1;margin:12px 0}.preco .v small{font-size:22px}
+.preco{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:8px;padding:40px 36px;text-align:center;max-width:520px;margin:0 auto}
+.preco .v{font-size:54px;font-weight:700;line-height:1;margin:12px 0;color:var(--ink)}.preco .v small{font-size:20px}
 .preco p{color:var(--g);font-size:16px}
-details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
-summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:var(--g);font-size:16px}
+details{border-bottom:1px solid var(--line);padding:16px 4px;margin:0}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}details p{margin:10px 0 0;color:var(--g);font-size:16px}
 footer{padding:36px 0;color:var(--g);font-size:14px;text-align:center}
-@media(max-width:760px){body{font-size:17px}h1{font-size:36px}h2{font-size:28px}header:after{width:300px;height:300px;right:-160px;top:-120px}.hero{margin-top:40px}.ideia{grid-template-columns:repeat(2,1fr)}.duas{grid-template-columns:1fr}.mod{flex-direction:column;gap:2px}section{padding:50px 0}}
+@media(max-width:760px){body{font-size:17px}h1{font-size:34px}h2{font-size:26px}.hero{margin-top:40px}.ideia{grid-template-columns:repeat(2,1fr)}.duas{grid-template-columns:1fr}.mod{flex-direction:column;gap:2px}section{padding:52px 0}}
 </style>
 </head>
 <body>
@@ -122,7 +121,7 @@ footer{padding:36px 0;color:var(--g);font-size:14px;text-align:center}
 </div></section>
 
 <section id="comprar" class="dark"><div class="w">
-<div class="preco" style="background:#fff;color:var(--ink)">
+<div class="preco" style="background:var(--paper);color:var(--ink)">
 <div class="k" style="color:var(--cd)">Acesso completo</div>
 <div class="v"><small>R$</small> 97</div>
 <p>Pagamento único · acesso pela área de membros da Kiwify</p>
